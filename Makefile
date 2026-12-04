@@ -1,20 +1,19 @@
-.PHONY: all
+.PHONY: all personal cv.pdf coverletter.pdf clean distclean
 
-CC = latexmk
-BUILD_DIR = build
-CV_DIR = cv
-CV_TEX_DIR = $(CV_DIR)/tex
-CV_SRCS = $(shell find $(CV_TEX_DIR) -name '*.tex')
-COVER_DIR = cover
+LATEXMK = latexmk
 
-all: $(foreach x, coverletter cv, $x.pdf)
+all: personal
 
-cv.pdf: $(CV_DIR)/cv.tex $(CV_SRCS)
-	@cp -r $(CV_TEX_DIR) $(BUILD_DIR)
-	$(CC) -output-directory=$(BUILD_DIR) $<
+personal: cv.pdf coverletter.pdf
 
-coverletter.pdf: $(COVER_DIR)/coverletter.tex
-	$(CC) -output-directory=$(BUILD_DIR) $<
+cv.pdf:
+	$(LATEXMK) cv/cv.tex
+
+coverletter.pdf:
+	$(LATEXMK) cover/coverletter.tex
 
 clean:
-	@rm -rf $(BUILD_DIR)
+	$(LATEXMK) -c
+
+distclean:
+	$(LATEXMK) -C

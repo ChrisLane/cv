@@ -7,11 +7,13 @@
 *.fls
 *.out
 *.toc
+*.fdb_latexmk
+*.synctex.gz
+/build/
 
 ## Intermediate documents:
 *.dvi
 *-converted-to.*
-<<<<<<< HEAD
 
 ### Editor ###
 ## Vim & Emacs temp files:
