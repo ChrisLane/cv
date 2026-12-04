@@ -486,7 +486,7 @@
 \newcommand{\acvHeaderAfterQuoteSkip}{5mm}
 
 % Others
-\newcommand{\acvSectionTopSkip}{3mm}
+\newcommand{\acvSectionTopSkip}{1mm}
 \newcommand{\acvSectionContentTopSkip}{2.5mm}
 
 
@@ -846,12 +846,13 @@
   \begin{multicols}{2}
   \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
     \setlength{\parskip}{0pt}
+    \interlinepenalty=10000
     \renewcommand{\labelitemi}{\bullet}
 }{%
   \end{itemize}
   \end{multicols}
   \end{justify}
-  \vspace{-8.0mm}
+  \vspace{-4.0mm}
 }
 
 
