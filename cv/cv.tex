@@ -42,6 +42,8 @@
 % Set false if you don't want to highlight section with awesome color
 \setbool{acvSectionColorHighlight}{false}
 
+\hyphenpenalty=10000
+
 % If you would like to change the social information separator from a pipe (|) to something else
 \renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
 
@@ -53,7 +55,7 @@
 % Available options: circle|rectangle,edge/noedge,left/right
 % \photo{profile.png}
 \name{Chris}{Lane}
-\position{Software Engineer}
+\position{Staff Software Engineer}
 \address{United Kingdom}
 
 \mobile{+44 (0) 797 749 8028}
@@ -89,12 +91,12 @@
 %	CV/RESUME CONTENT
 %	Each section is imported separately, open each file in turn to modify content
 %-------------------------------------------------------------------------------
-\input{cv/tex/education.tex}
-\input{cv/tex/skills.tex}
 \input{cv/tex/experience.tex}
+\input{cv/tex/skills.tex}
+\input{cv/tex/education.tex}
 \input{cv/tex/honours.tex}
-\input{cv/tex/projects.tex}
-\input{cv/tex/extracurricular.tex}
+% \input{cv/tex/projects.tex}
+% \input{cv/tex/extracurricular.tex}
 % \input{cv/tex/presentation.tex}
 % \input{cv/tex/writing.tex}
 % \input{cv/tex/committees.tex}
